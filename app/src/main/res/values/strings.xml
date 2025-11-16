@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Clinnect</string>
+    <string name="bookings">Bookings</string>
+    <string name="doctor_s_sched">Doctor\'s Sched</string>
+    <string name="queue">Queue</string>
+    <string name="doctor_s_schedule">Doctor\'s Schedule</string>
+    <string name="home">Home</string>
+</resources>
